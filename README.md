@@ -1,4 +1,3 @@
-# web-development-internship
 # Web Development Internship
 
 Hi! I'm Muzamil, a B.Tech CSE student currently learning web development.
