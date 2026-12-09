@@ -6,7 +6,7 @@ I created this repository to keep track of the tasks and projects I work on duri
 
 I'll be uploading my code, screenshots, and other project files here as I complete each task.
 
-K will uplaod
+I will upload
 - Internship tasks and assignments
 - HTML, CSS and JavaScript practice
 - Small projects and experiments
